@@ -1,0 +1,117 @@
+/* 메인 페이지 스타일 */
+#wrap {
+    width: 100%;
+    min-width: 1920px;
+}
+.inner {
+    position: relative;
+    width: 100%;
+    margin: auto;
+    box-sizing: border-box;
+}
+
+#header {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+#header .inner {
+    width: 1580px;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#header h1 {
+}
+#header .util {
+    display: flex;
+    gap: 15px;
+    color: #fff;
+    opacity: 80%;
+}
+#header .util i {
+    font-size: 25px;
+}
+#visual {
+    position: relative;
+}
+#visual .logo {
+}
+#visual img {
+    width: 100%;
+}
+#main .text-box {
+}
+#main .text-box h2 {
+}
+#main .text-box h2 + p {
+}
+
+.project {
+    background: #fff;
+}
+.project img {
+}
+.project dl dt {
+}
+.project dl dd {
+}
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f5f5f5;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between; 
+  align-items: flex-start;
+}
+
+.sitemap {
+  display: flex;
+  gap: 40px;
+}
+
+/* 공통 inner 컨테이너 */
+.inner {
+  max-width: 1200px;   
+  margin: 0 auto;     
+}
+/* info-section */
+.info-section {
+  padding: 80px 0;
+  background-color: #f9f9f9;
+}
+
+.info-section .inner {
+  display: flex;     
+  gap: 40px;          
+  justify-content: center;
+}
+
+.card-customer,
+.card.recruit {
+  flex: 1;            
+  background: #fff;
+  padding: 40px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.card-customer .bg-img {
+  background: #eee;   
+  padding: 60px 20px;
+}
+
+.card-customer .label {
+  font-size: 20px;
+  font-weight: bold;
+}

@@ -1,0 +1,226 @@
+#main-visual {
+}
+#main-visual .visual {
+    height: 915px;
+    width: 100%;
+    overflow: hidden;
+}
+#main-visual .visual .swiper-slide {
+    position: relative;
+}
+#main-visual .visual .swiper-slide img {
+    display: block;
+}
+#main-visual .visual .swiper-slide h2,
+#main-visual .visual .swiper-slide p {
+    position: absolute;
+    right: 170px;
+    top: 50%;
+    z-index: 200;
+    color: #fff;
+}
+#main-visual .visual .swiper-slide h2 {
+    font-size: 84px;
+    top: 640px;
+}
+#main-visual .visual .swiper-slide p {
+    font-size: 38px;
+    top: 749px;
+}
+body {
+    margin: 0;
+    /* height: 100vh; */
+    padding: 0;
+    position: relative;
+    overflow-x: hidden;
+}
+#content {
+    /* background: transparent; */
+    background: none;
+}
+#content .project {
+}
+#content .project .swiper-slide {
+    width: 1450px;
+    height: 925px;
+    position: relative;
+    overflow: hidden;
+}
+#content .project .swiper-slide img {
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+#content .project .swiper-slide img:nth-child(1) {
+    width: 113px;
+    height: 113px;
+    top: 315px;
+    left: 585px;
+    z-index: 3;
+}
+#content .project .swiper-slide img:nth-child(2) {
+    position: absolute;
+    width: 1300px;
+    height: 830px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+#content .project .swiper-slide img:nth-child(3) {
+    position: absolute;
+    width: 650px;
+    /* width: 45%; */
+    height: 830px;
+    /* height: auto; */
+    top: 50%;
+    left: 310px;
+    /* left: 20%; */
+    transform: translateY(-50%);
+    z-index: 2;
+}
+#content .project .swiper-slide dl {
+    color: #fff;
+    z-index: 4;
+}
+#content .project .swiper-slide dl dt {
+    position: absolute;
+    font-size: 1.4vw;
+    font-weight: bold;
+    top: 437px;
+    /* top: 47%; */
+    left: 525px;
+    /* left: 38%; */
+    /* transform: translate(-50%, -50%); */
+}
+#content .project .swiper-slide dl dd {
+    position: absolute;
+    font-size: 1vw;
+    line-height: 1.5;
+    top: 500px;
+    /* top: 55%; */
+    left: 435px;
+    /* left: 35%; */
+    /* transform: translate(-50%, -50%); */
+}
+.csr .container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 1580px;
+    margin: auto;
+}
+
+.card .swiper {
+    padding: 0;
+    flex: 1;
+    overflow: hidden;
+    /* transition: transform 0.3s ease; */
+    text-align: center;
+}
+/* .news-room {
+  padding: 100px 0;
+  background-color: #f9f9f9;
+} */
+
+.content-card {
+    display: flex;
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 60px;
+    gap: 40px;
+    align-items: center;
+}
+.card .swiper-slide img {
+    width: 440px;
+    height: 630px;
+    object-fit: cover;
+}
+.card .swiper-slide dl {
+    padding: 15px;
+}
+.card .swiper-slide dl dt {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.card .swiper-slide dl dd {
+    font-size: 14px;
+    color: #fff;
+}
+
+.card:hover {
+}
+
+.news {
+    /* display: none; */
+}
+.news-section {
+    position: relative;
+    background-color: #f9f9f9;
+    display: flex;
+    align-items: center;
+}
+.content-card {
+    position: relative;
+    z-index: 2;
+    width: 900px;
+    background: #fff;
+    padding: 60px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+.text-area {
+    order: 1;
+    flex: 1;
+}
+.title {
+    font-size: 24px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+.description {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+.more-btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 25px;
+    background-color: #3b4899;
+    color: #fff;
+    border-radius: 30px;
+    font-size: 14px;
+}
+
+.image-area {
+    order: 2;
+    flex: 1;
+}
+.image-area img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.pagination {
+    margin-top: 30px;
+    display: flex;
+    gap: 8px;
+}
+.dot {
+    width: 8px;
+    height: 8px;
+    background: #ccc;
+    border-radius: 50%;
+}
+.dot.active {
+    background: #d32f2f;
+    width: 8px;
+}
